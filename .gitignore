@@ -1,0 +1,19 @@
+.idea/
+__pycache__/
+LabletAnomaly.egg-info/
+.venv/
+.env
+
+# Data / outputs
+PatchCore_data_1/
+models/
+results/
+*.pth
+*.pt
+*.ckpt
+*.faiss
+*.pkl
+
+# Local artifacts
+frame_*.jpg
+*_heatmap.png
